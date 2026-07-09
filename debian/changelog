@@ -1,0 +1,7 @@
+php-open-telemetry-exporter-otlp (1.4.0-1) UNRELEASED; urgency=medium
+
+  * Initial packaging of open-telemetry/exporter-otlp (tag 1.4.0),
+    completing the OpenTelemetry PHP SDK dependency chain used by
+    MultiFlexi's OTLP metrics exporter.
+
+ -- Vítězslav Dvořák <info@vitexsoftware.cz>  Thu, 09 Jul 2026 13:43:23 +0200

@@ -1,0 +1,32 @@
+Source: php-open-telemetry-exporter-otlp
+Section: php
+Priority: optional
+Maintainer: Vítězslav Dvořák <info@vitexsoftware.cz>
+Build-Depends:
+ debhelper-compat (= 13),
+ pkg-php-tools,
+ php-cli,
+ jq,
+ phpab,
+ appstream,
+Standards-Version: 4.7.0
+Homepage: https://github.com/open-telemetry/opentelemetry-php
+Rules-Requires-Root: no
+Vcs-Git: https://github.com/Vitexus/exporter-otlp.git
+Vcs-Browser: https://github.com/Vitexus/exporter-otlp
+
+Package: php-open-telemetry-exporter-otlp
+Architecture: all
+Multi-Arch: foreign
+Depends:
+ ${misc:Depends},
+ php-common,
+ php-http-discovery,
+ php-open-telemetry-gen-otlp-protobuf,
+ php-open-telemetry-api,
+ php-open-telemetry-sdk,
+ composer,
+Description: OTLP exporter for OpenTelemetry PHP
+ Exports OpenTelemetry traces, metrics and logs over the OTLP protocol
+ (HTTP/protobuf, HTTP/JSON, or stdout) to a collector. This is the
+ exporter MultiFlexi uses for its OTLP metrics integration.

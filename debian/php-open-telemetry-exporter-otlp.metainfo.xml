@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="generic">
+  <id>cz.vitexsoftware.php-open-telemetry-exporter-otlp</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <name>OpenTelemetry OTLP Exporter for PHP</name>
+  <summary>OTLP exporter for OpenTelemetry PHP</summary>
+  <description>
+    <p>
+      Exports OpenTelemetry traces, metrics, and logs over the OTLP
+      protocol (HTTP/protobuf, HTTP/JSON, or stdout) to a collector.
+      This is the exporter MultiFlexi uses for its OTLP metrics
+      integration.
+    </p>
+  </description>
+  <icon type="stock">package-x-generic</icon>
+  <url type="homepage">https://github.com/open-telemetry/opentelemetry-php</url>
+</component>
