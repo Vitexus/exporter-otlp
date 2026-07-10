@@ -5,7 +5,9 @@
 // debian:forky disabled: Forky is still unstable/research-only.
 // The full Debian package ecosystem is not yet available for Forky.
 // Re-enable once the stack builds cleanly for Forky.
-String[] distributions = ['debian:bookworm', 'debian:trixie', 'ubuntu:jammy', 'ubuntu:noble']
+// ubuntu:jammy disabled: php-google-protobuf (transitive dep via
+// php-open-telemetry-gen-otlp-protobuf) is not packaged for jammy.
+String[] distributions = ['debian:bookworm', 'debian:trixie', 'ubuntu:noble']
 
 String vendor = 'vitexsoftware'
 //String distroFamily = ''
